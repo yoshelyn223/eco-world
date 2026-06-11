@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco World - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor-menu">
+        <h1>🌱 ECO WORLD 🌱</h1>
+        <p>El Dr. Basura está contaminando la ciudad. ¡Necesitamos tu ayuda!</p>
+        
+        <div class="formulario">
+            <input type="text" id="nombreJugador" placeholder="Escribe tu nombre de Héroe" required>
+            <button onclick="comenzarJuego()">¡Salvar la Ciudad!</button>
+        </div>
+    </div>
+
+    <script>
+        function comenzarJuego() {
+            const nombre = document.getElementById("nombreJugador").value;
+            if (nombre.trim() !== "") {
+                localStorage.setItem("heroe", nombre); // Guardamos el nombre en el navegador
+                window.location.href = "juego.html";   // Redirigimos al juego
+            } else {
+                alert("Por favor, ingresa un nombre para tu héroe.");
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco World - En Acción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div id="interfaz-juego">
+        <div id="marcador">
+            <span>Héroe: <strong id="nombrePantalla"></strong></span> | 
+            <span>Nivel: <strong id="nivel">1</strong></span> | 
+            <span>Progreso: <strong id="puntos">0</strong>/5</span>
+        </div>
+        
+        <h3 id="tituloMision">Misión 1: Limpia el Parque Central</h3>
+        
+        <canvas id="canvasJuego" width="800" height="400"></canvas>
+        
+        <p class="instrucciones">Usa las flechas del teclado (← ↑ → ↓) para moverte y recolectar los residuos.</p>
+    </div>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>
